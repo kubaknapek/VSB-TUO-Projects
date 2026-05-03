@@ -23,7 +23,4 @@ GitHub standardně stahuje celý repozitář najednou. Pokud vás zajímá pouze
 3. Vložte zkopírovanou adresu do pole a klikněte na tlačítko **Download**.
 4. Automaticky se vám vygeneruje a stáhne `.zip` soubor pouze s touto složkou.
 
----
 
-## 🛠️ Instalace a spuštění
-Každá složka obsahuje své vlastní instrukce (pokud jsou vyžadovány) pro kompilaci nebo spuštění daného projektu.
