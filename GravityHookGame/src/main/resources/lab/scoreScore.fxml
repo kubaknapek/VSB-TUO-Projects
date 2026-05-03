@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="600.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lab.Controllers.ScoreController">
+   <children>
+      <ImageView fitHeight="600.0" fitWidth="300.0" layoutX="29.0" layoutY="166.0" pickOnBounds="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@gameWinBackground.png" />
+         </image>
+      </ImageView>
+      <VBox prefHeight="200.0" prefWidth="100.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <HBox alignment="CENTER" prefHeight="180.0" prefWidth="300.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Score Board">
+                     <font>
+                        <Font name="Arial" size="44.0" />
+                     </font>
+                     <fill>
+                        <LinearGradient endX="1.0" endY="1.0">
+                           <stops>
+                              <Stop>
+                                 <color>
+                                    <Color green="0.19285714626312256" blue="1.0" />
+                                 </color>
+                              </Stop>
+                              <Stop offset="1.0">
+                                 <color>
+                                    <Color red="1.0" green="1.0" blue="1.0" />
+                                 </color>
+                              </Stop>
+                           </stops>
+                        </LinearGradient>
+                     </fill>
+                  </Text>
+               </children>
+            </HBox>
+            <HBox prefHeight="340.0" prefWidth="300.0">
+               <children>
+                  <TableView fx:id="idTable" style="-fx-control-inner-background: transparent; -fx-background-color: transparent; -fx-background-insets: 0; -fx-control-inner-background:: #2b2b2b;" HBox.hgrow="ALWAYS">
+                    <columns>
+                      <TableColumn id="tablePlayerName" fx:id="c1Table" minWidth="-1.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-control-inner-background: transparent; -fx-background-insets: 0; -fx-control-inner-background: grey;" text="PlayerName" />
+                      <TableColumn id="tableScore" fx:id="c2Table" maxWidth="1.7976931348623157E308" minWidth="-1.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-control-inner-background: transparent; -fx-background-insets: 0; -fx-control-inner-background: grey;" text="Score" />
+                    </columns>
+                  </TableView>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="77.0" prefWidth="300.0" spacing="20.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#btnPlay" text="Play" />
+                  <Button mnemonicParsing="false" onAction="#btnMenu" text="Menu" />
+                  <Button mnemonicParsing="false" onAction="#btnExit" text="Exit" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

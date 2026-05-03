@@ -1,0 +1,6 @@
+module PubSystem
+typeinfo appPubSystem.qmltypes
+prefer :/qt/qml/PubSystem/
+Main 254.0 Main.qml
+depends QtQuick
+

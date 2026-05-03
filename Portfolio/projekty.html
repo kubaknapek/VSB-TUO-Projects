@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje práce | Jakub Knapek</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .card-img-top {
+            height: 280px; /* Trochu jsem výšku zvětšil, aby nápis lépe vynikl */
+            object-fit: cover;
+            object-position: bottom; /* Klíčové: udrží spodní část obrázku s nápisem viditelnou */
+        }
+        .card {
+            border: 1px solid rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="fade-in">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Jakub Knapek</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Domů</a></li>
+                    <li class="nav-item"><a class="nav-link" href="o-mne.html">Kdo jsem</a></li>
+                    <li class="nav-item"><a class="nav-link" href="technologie.html">Technologie</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="projekty.html">Moje práce</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="vanta-header" class="page-header" data-aos="fade-down" style="position: relative; overflow: hidden;">
+        <div class="container" style="position: relative; z-index: 2;">
+            <h1 class="h1Special">Moje práce</h1>
+            <p class="pSpecial">Realizované projekty a software</p>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <div class="row g-4">
+            
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card shadow-sm h-100 border-0">
+                    <img src="Resources/GravityMenu.png" class="card-img-top rounded-top" alt="Gravity Hook">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Gravity Hook</h5>
+                        <p class="card-text text-muted flex-grow-1">
+                            Dynamická arkádová hra zaměřená na fyziku a postřeh. Hlavním úkolem hráče je vyšplhat co nejvýše pomocí mechaniky přitahovacího háku, přičemž se musí precizně trefovat do záchytných bodů a vyhýbat se nástrahám. 
+                        </p>
+                        <p class="mb-3"><strong>Technologie:</strong> Java</p>
+                        <a href="https://github.com/kubaknapek/GravityHook.git" target="_blank" class="btn btn-primary w-100 shadow-sm">
+                            <i class="bi bi-github"></i> GitHub Projekt
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="card shadow-sm h-100 border-0">
+                    <img src="Resources/marvelstudios.jpg" class="card-img-top rounded-top" alt="Marvel Databáze">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Marvel Databáze</h5>
+                        <p class="card-text text-muted flex-grow-1">
+                            Robustní webový informační systém pro správu a vyhledávání dat o postavách ze světa Marvel. Aplikace se zaměřuje na efektivní propojení backendové logiky s databází pro rychlé filtrování hrdinů.
+                        </p>
+                        <p class="mb-3"><strong>Technologie:</strong> PHP, MySQL (spolupráce s kesutrab)</p>
+                        <a href="https://github.com/kesutraB/WEA-projekt.git" target="_blank" class="btn btn-primary w-100 shadow-sm">
+                            <i class="bi bi-github"></i> GitHub Projekt
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="card shadow-sm h-100 border-0">
+                    <img src="Resources/PUB.jpg" class="card-img-top rounded-top" alt="CingrPub">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Rezervační systém CingrPub</h5>
+                        <p class="card-text text-muted flex-grow-1">
+                             Webová platforma navržená pro správu rezervací. Systém zahrnuje správu stolů, sledování obsazenosti v reálném čase a přehlednou administraci pro personál podniku.
+                        </p>
+                        <p class="mb-3"><strong>Technologie:</strong> Python</p>
+                        <a href="https://github.com/kubaknapek/CingrPub.git" target="_blank" class="btn btn-primary w-100 shadow-sm">
+                            <i class="bi bi-github"></i> GitHub Projekt
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-0">© 2024 Jakub Knapek - Vytvořeno pomocí Bootstrapu a AOS</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        VANTA.NET({
+            el: "#vanta-header",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x0d6efd,
+            backgroundColor: 0x212529,
+            points: 12.00,
+            maxDistance: 22.00,
+            spacing: 16.00
+        });
+        AOS.init({ duration: 1000, once: false, mirror: true });
+    </script>
+</body>
+</html>
